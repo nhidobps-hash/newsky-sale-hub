@@ -1,0 +1,12 @@
+.clasp.json
+.clasprc.json
+*.xlsx
+*.xls
+*.csv
+exports/
+backup/
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
